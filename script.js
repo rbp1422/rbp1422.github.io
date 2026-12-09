@@ -11,35 +11,39 @@ randomImage2();
 });
 
 
-let index;
+let index1;
+let index2;
 
 randomImage1();
+randomImage2();
+
+
+
 
 
 function randomImage1() {
 
-const randomIndex = Math.floor(Math.random() * srcArray.length);
+const randomIndex1 = Math.floor(Math.random() * srcArray.length);
 
-if (randomIndex !== index){
-imgE1.src = srcArray[randomIndex];
+if (randomIndex1 !== index1){
+imgE1.src = srcArray[randomIndex1];
 
-index = randomIndex;
+index1 = randomIndex1;
 
 }else{
 randomImage1();
-
 }
 
 }
 
 function randomImage2() {
 
-const randomIndex = Math.floor(Math.random() * srcArray.length);
+const randomIndex2 = Math.floor(Math.random() * srcArray.length);
 
-if (randomIndex !== index){
-imgE2.src = srcArray[randomIndex];
+if (randomIndex2 !== index2){
+imgE2.src = srcArray[randomIndex2];
 
-index = randomIndex;
+index2 = randomIndex2;
 
 }else{
 randomImage2();
