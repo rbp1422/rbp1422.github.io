@@ -6,16 +6,20 @@ const srcArray = ["photos/photo1.jpg", "photos/photo2.jpg", "photos/photo3.jpg",
 
 
 btn.addEventListener('click', () => {
-randomImage1();
+
+
 randomImage2();
+randomImage1();
+
 });
 
 
 let index1;
 let index2;
 
-randomImage1();
 randomImage2();
+randomImage1();
+
 
 
 
@@ -25,12 +29,12 @@ function randomImage1() {
 
 const randomIndex1 = Math.floor(Math.random() * srcArray.length);
 
-if (randomIndex1 !== index1){
-imgE1.src = srcArray[randomIndex1];
+if (randomIndex1 !== index1 && randomIndex1 !== index2) {
+    imgE1.src = srcArray[randomIndex1];
 
-index1 = randomIndex1;
-
-}else{
+    index1 = randomIndex1;
+}
+else{
 randomImage1();
 }
 

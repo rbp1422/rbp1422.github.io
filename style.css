@@ -1,5 +1,55 @@
 body{
-background-color: #1f2226;
+
+    background-color: rgb(6, 7, 14) ;
 
 
+}
+
+
+
+
+
+
+.topLeftPhoto{
+     width: 20 px ;
+height: 20 px;
+position: absolute;
+left: 200px;
+top: 200px;
+  transform: translate(-50%, -50%);
+
+
+}
+
+.bottomLeftPhoto{
+  width: 20 px ;
+height: 20 px;
+position: absolute;
+left: 200px;
+top: 420px;
+  transform: translate(-50%, -50%);
+
+}
+
+
+
+
+img{
+    display:block;
+    margin: 0px auto;
+    width: auto;
+    height: 200px;
+}
+
+video{
+    display:block;
+    margin: 0px auto;
+    width: 400px;
+    height: 400px;
+}
+
+
+button{
+    display:block;
+    margin: 0px auto;
 }
